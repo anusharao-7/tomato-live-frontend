@@ -27,7 +27,7 @@ interface RestaurantOption {
 
 const RESTAURANTS: RestaurantOption[] = [
   {
-    id: '22222222-2222-2222-2222-222222222222',
+    id: 'e84f9d37-ebe4-4aee-9448-0b77e50e34f4',
     name: 'Tomato Test Restaurant',
     lat: 15.4589,
     lng: 75.0078,
